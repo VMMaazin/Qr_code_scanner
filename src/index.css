@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-white antialiased selection:bg-mint/30 overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .bg-blob {
+    @apply absolute rounded-full mix-blend-screen filter blur-[100px] opacity-40;
+  }
+}

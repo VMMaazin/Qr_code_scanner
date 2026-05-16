@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  @apply bg-background text-white antialiased selection:bg-mint/30 overflow-x-hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+@layer components {
+  .glass {
+    @apply border border-line bg-panel shadow-glow backdrop-blur-2xl;
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-line bg-white/[0.08] px-4 py-3 text-sm text-white outline-none transition placeholder:text-white/40 focus:border-mint focus:ring-2 focus:ring-mint/20;
+  }
+
+  .label {
+    @apply text-xs font-semibold uppercase tracking-wider text-white/60;
+  }
+}
+
+@layer utilities {
+  .bg-blob {
+    @apply absolute rounded-full mix-blend-screen filter blur-[100px] opacity-40;
+  }
+}
